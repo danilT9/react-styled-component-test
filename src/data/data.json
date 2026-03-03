@@ -1,0 +1,42 @@
+[
+  {
+    "id": 0,
+    "src": "https://www.foodandwine.com/thmb/On10yRSq1eC13FmpyU4BTumJ6cA=/750x0/filters:no_upscale():max_bytes(150000):strip_icc()/crispy-comte-cheesburgers-FT-RECIPE0921-6166c6552b7148e8a8561f7765ddf20b.jpg",
+    "name": "Smoked salmon burger",
+    "time": 20,
+    "servings": 6,
+    "calories": 210,
+    "price": 150,
+    "difficulty": 0
+  },
+  {
+    "id": 1,
+    "src": "https://assets.bonappetit.com/photos/62b4926736e0c90647da6b71/1:1/w_2560%2Cc_limit/0623-diana-yen-tomato-recipe-lede.jpg",
+    "name": "Tomatoes With Creamy Feta",
+    "time": 15,
+    "servings": 3,
+    "calories": 600,
+    "price": 250,
+    "difficulty": 0
+  },
+  {
+    "id": 3,
+    "src": "https://mccormick.widen.net/content/uvjk9yurf1/original/spicy_potato_salad_637390546085236844_800x800.jpg",
+    "name": "Spicy potato salad",
+    "time": 30,
+    "servings": 2,
+    "calories": 320,
+    "price": 450,
+    "difficulty": 1
+  },
+  {
+    "id": 4,
+    "src": "https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg",
+    "name": "Chicken Biryani",
+    "time": 40,
+    "servings": 4,
+    "calories": 700,
+    "price": 1150,
+    "difficulty": 3
+  }
+]
